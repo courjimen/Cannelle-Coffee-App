@@ -32,7 +32,7 @@ struct Coffee: Hashable {
         
         return price * (1 + taxRate)
     }
-    
+
 }
 
 struct Snack: Hashable {

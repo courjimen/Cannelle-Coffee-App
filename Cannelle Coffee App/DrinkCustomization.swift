@@ -1,3 +1,5 @@
+// xcode: set sdk=iOS
+
 //
 //  DrinkCustomization.swift
 //  Cannelle Coffee App
@@ -124,7 +126,7 @@ struct DrinkCustomizationView: View {
                         isShowingSheet.toggle()
                     } label: {
                         Text("Check Out")
-                            .font(.custom("PlayfairDisplay-Bold", size: 28))
+                            .font(.custom(" PlayfairDisplay-Bold", size: 28))
                             .foregroundColor(.white)
                             .background(Color.accentGold)
                             .overlay(RoundedRectangle(cornerRadius: 4).stroke(Color.cafe, lineWidth: 1))

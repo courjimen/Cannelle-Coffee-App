@@ -11,7 +11,7 @@ struct SnackOrderView: View {
     
     var body: some View {
         VStack {
-            Text("Order details")
+            Text("Page Coming Soon")
         }
     }
 }
